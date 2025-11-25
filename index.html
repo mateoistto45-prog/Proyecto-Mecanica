@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simulador MRUV</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+    <h1>Simulador de Movimiento Rectilíneo Uniformemente Variado (MRUV)</h1>
+
+    <div class="container">
+
+        <div class="inputs">
+            <h2>Datos de entrada</h2>
+
+            <label>Posición inicial (x₀):</label>
+            <input id="x0" type="number" step="any" value="0">
+
+            <label>Velocidad inicial (v₀):</label>
+            <input id="v0" type="number" step="any" value="0">
+
+            <label>Aceleración (a):</label>
+            <input id="a" type="number" step="any" value="1">
+
+            <label>Tiempo total (t):</label>
+            <input id="t" type="number" step="any" value="5">
+
+            <button onclick="simular()">Simular</button>
+        </div>
+
+        <div class="resultados">
+            <h2>Resultados</h2>
+            <table>
+                <tr><th>Variable</th><th>Resultado</th></tr>
+                <tr><td>Posición final (x)</td><td id="res-x"></td></tr>
+                <tr><td>Velocidad final (v)</td><td id="res-v"></td></tr>
+            </table>
+        </div>
+
+    </div>
+
+    <h2>Animación del movimiento</h2>
+    <div id="escena">
+        <div id="objeto"></div>
+    </div>
+
+    <h2>Gráficas del movimiento</h2>
+
+<div class="graficas">
+    <canvas id="graficaPos"></canvas>
+    <canvas id="graficaVel"></canvas>
+</div>
+
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+
+    <script src="js/script.js"></script>
+</body>
+</html>
